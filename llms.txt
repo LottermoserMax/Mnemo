@@ -2,9 +2,16 @@
 
 > Flashcards for iPhone, iPad and Mac by Max Lottermoser. Free for two personal decks of 25 cards each. A one-time Pro purchase unlocks personal decks in widgets and adaptive review. AI import uses an external tool chosen by the user.
 
+## Study workflows
+
+- Interactive iPhone and iPad widgets support flipping, rating recall and answering multiple-choice questions. Free widgets use sample decks.
+- Study offline or sync via iCloud. Use cloze cards for vocabulary, image occlusion for diagrams and LaTeX for equations.
+- Import compatible Anki .apkg, CSV or JSON files. Review field assignments first. AI generation happens outside Mnemo.
+- Pro adds unlimited decks and cards and FSRS scheduling based on review history.
+
 ## Product and support
 
-- [Flashcards in your widgets](https://lottermosermax.github.io/Mnemo/app/en/)
+- [Mnemo flashcard widgets and study FAQ](https://lottermosermax.github.io/Mnemo/app/en/)
 - [Karteikarten im Widget](https://lottermosermax.github.io/Mnemo/app/de/)
 - [Des fiches dans vos widgets](https://lottermosermax.github.io/Mnemo/app/fr/)
 - [Tarjetas de estudio en widgets](https://lottermosermax.github.io/Mnemo/app/es/)
